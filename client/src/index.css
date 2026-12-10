@@ -1,0 +1,68 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/archivo/wdth.css';
+@import 'leaflet/dist/leaflet.css';
+
+@theme {
+  --font-sans: 'Archivo Variable', system-ui, sans-serif;
+  --color-monsoon: #0f3d33;
+  --color-fern: #17705a;
+  --color-leaf: #dcebe3;
+  --color-sky: #cfe3ee;
+  --color-mist: #f3f5f4;
+  --color-night: #0b1f1b;
+  --color-marigold: #ffb703;
+  --color-granite: #4d5f65;
+  --color-laterite: #a63d24;
+  --color-line: #ccd8db;
+}
+
+@layer base {
+  html { scroll-behavior: auto; }
+  body { @apply bg-mist text-monsoon antialiased; }
+  h1, h2, h3 { text-wrap: balance; }
+  button, [role='button'], select, summary { cursor: pointer; }
+  button:disabled { cursor: not-allowed; }
+  :focus-visible { outline: 3px solid var(--color-fern); outline-offset: 2px; }
+}
+
+/* Headlines use the wide end of Archivo, like painted road signs. */
+@utility wide { font-stretch: 118%; font-weight: 750; letter-spacing: -0.015em; }
+@utility tnum { font-variant-numeric: tabular-nums; }
+
+@layer components {
+  .btn, .btn-primary, .btn-sun, .btn-quiet { @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-md px-5 py-2 font-semibold transition-colors disabled:opacity-55; }
+  .btn-primary { @apply bg-monsoon text-white hover:bg-fern; }
+  .btn-sun { @apply bg-marigold text-monsoon hover:bg-[#ffc531]; }
+  .btn-quiet { @apply border border-line bg-white text-monsoon hover:border-monsoon; }
+  .link { @apply font-semibold text-fern underline underline-offset-4 hover:text-monsoon; }
+  .field { @apply min-h-11 w-full rounded-md border border-[#8fa3a8] bg-white px-3 py-2 text-monsoon placeholder:text-[#6b7d82]; }
+  .label { @apply mb-1 block text-sm font-semibold; }
+  .chip { @apply inline-flex min-h-9 items-center gap-1.5 rounded-full border border-[#8fa3a8] bg-white px-3.5 text-sm font-medium hover:border-monsoon; }
+  .chip[aria-pressed='true'] { @apply border-monsoon bg-monsoon text-white; }
+  .panel { @apply rounded-lg bg-white; }
+}
+
+dialog::backdrop { background: rgb(11 31 27 / 0.6); }
+
+/* A kilometre stone: round yellow head, white body. */
+.stone { border-radius: 11rem 11rem 0.5rem 0.5rem; overflow: hidden; background: #fff; }
+.stone-head { background: var(--color-marigold); }
+
+.range { position: absolute; inset: 0; width: 100%; appearance: none; background: none; pointer-events: none; height: 1.75rem; margin: 0; }
+.range::-webkit-slider-thumb { appearance: none; pointer-events: auto; height: 1.375rem; width: 1.375rem; border-radius: 999px; background: var(--color-monsoon); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--color-monsoon); cursor: grab; }
+.range::-moz-range-thumb { pointer-events: auto; height: 1rem; width: 1rem; border-radius: 999px; background: var(--color-monsoon); border: 3px solid #fff; box-shadow: 0 0 0 1px var(--color-monsoon); cursor: grab; }
+.range:focus-visible { outline: none; }
+.range:focus-visible::-webkit-slider-thumb { outline: 3px solid var(--color-marigold); }
+.range:focus-visible::-moz-range-thumb { outline: 3px solid var(--color-marigold); }
+
+/* Text on photographs: a shade that follows the picture instead of a flat box. */
+.shade-up { background: linear-gradient(to top, rgb(11 31 27 / 0.88), rgb(11 31 27 / 0.35) 45%, transparent 75%); }
+.shade-side { background: linear-gradient(to right, rgb(11 31 27 / 0.82), rgb(11 31 27 / 0.5) 42%, transparent 78%); }
+.no-bar { scrollbar-width: none; }
+.no-bar::-webkit-scrollbar { display: none; }
+
+.leaflet-container { font: inherit; z-index: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

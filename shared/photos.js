@@ -1,0 +1,70 @@
+/**
+ * Photographs from Wikimedia Commons. Each licence allows commercial use; CC BY and CC BY-SA need the credit
+ * that the /credits page shows. To replace a photo, change its line here, then run "npm run photos".
+ */
+export const PHOTOS = {
+  run: { path: "e/e5/Jogging_couple.jpg", licence: "CC BY-SA 2.0", author: "Ed Yourdon" },
+  trail_run: { path: "a/ac/Mountain_Runner_on_Becca_d%27Aver.jpg", licence: "CC BY-SA 4.0", author: "Rollopack" },
+  track_run: { path: "f/fe/Athletics_tracks_finish_line.jpg", licence: "Public domain", author: "Petey21" },
+  treadmill: { path: "4/4c/Woman_in_the_gym_listening_to_the_music_and_running_on_treadmill.jpg", licence: "CC BY 2.0", author: "Shixart1985" },
+  walk: { path: "4/40/Walking_on_the_promenade_%288024222065%29.jpg", licence: "CC BY 2.0", author: "Steve Slater" },
+  hike: { path: "6/6b/%D8%B5%D8%B9%D9%88%D8%AF_%D8%A8%D9%87_%D9%82%D9%84%D9%87_%D9%88%D9%84%DB%8C%D8%AC%DB%8C%D8%A7_%D8%AF%D8%B1_%D8%AD%D9%88%D8%A7%D9%84%DB%8C_%D8%B1%D9%88%D8%B3%D8%AA%D8%A7%DB%8C_%D8%AC%D8%A7%D8%B3%D8%A8_-_%D8%A7%D8%B3%D8%AA%D8%A7%D9%86_%D9%82%D9%85_09.jpg", licence: "CC BY 4.0", author: "Mostafameraji" },
+  wheelchair: { path: "f/f3/Wheelchair_racer_during_2013_London_Marathon_%284%29.JPG", licence: "CC BY-SA 3.0", author: "Chmee2" },
+  ride: { path: "d/d1/Cyclistes_sur_la_RD_201_aux_Marches_en_hiver_%28f%C3%A9vrier_2022%29.JPG", licence: "CC BY-SA 4.0", author: "Florian Pépellin" },
+  mtb: { path: "1/17/Mountain_bike_in_downhill_race.jpg", licence: "CC BY 2.0", author: "Paul Jerry" },
+  gravel: { path: "f/f9/A_cheerful_cyclist_on_the_Denali_Park_Road_%28fa060444-d1d8-45ca-86b6-5cc36ec4225c%29.JPG", licence: "Public domain", author: "NPS Photo / Emily Mesner" },
+  ebike: { path: "6/6c/A_man_riding_an_electric_bicycle.jpg", licence: "CC BY-SA 4.0", author: "Freshman404" },
+  handcycle: { path: "6/68/Handbike_02.jpg", licence: "CC BY-SA 3.0", author: "Kuebi" },
+  virtual_ride: { path: "b/bc/Fly%2C_fight_and_spin_%285021853%29.jpg", licence: "Public domain", author: "U.S. Air Force / Madeline Herzog" },
+  velomobile: { path: "7/7a/Velomobile_in_Emmerke.jpg", licence: "CC BY-SA 4.0", author: "Jacek Rużyczka" },
+  swim: { path: "6/6a/Flickr_-_Official_U.S._Navy_Imagery_-_A_U.S._Navy_officer_swims_the_50-meter_freestyle_during_a_Rim_of_the_Pacific_Exercise..jpg", licence: "Public domain", author: "Official U.S. Navy Page" },
+  open_water: { path: "4/4f/Weiswampach_triathlon_2007_men_swimming_start.jpg", licence: "CC BY-SA 3.0", author: "Steven Fruitsmaak" },
+  row: { path: "8/88/KingstonRegatta02.JPG", licence: "CC BY-SA 3.0", author: "Motmit" },
+  kayak: { path: "7/74/Low_brace_Youghiogheny_River_Ohiopyle%2C_PA.jpg", licence: "CC BY 2.0", author: "Andy (Truello), Pittsburgh" },
+  canoe: { path: "6/6f/Canoer_%28856650241%29.jpg", licence: "CC BY 2.0", author: "Gerry Thomasen" },
+  sup: { path: "c/c8/Stand-up_paddleboarding_on_the_Potomac_River_%2850865842357%29.png", licence: "CC BY-SA 2.0", author: "Ben Schumin" },
+  surf: { path: "2/2f/A_surfer_in_a_black_wetsuit_riding_a_breaking_wave_off_Newcastle_Beach%2C_New_South_Wales%2C_Australia.jpg", licence: "CC BY-SA 4.0", author: "KeepActive Australia" },
+  windsurf: { path: "6/6e/Windsurfing_lulu_1.JPG", licence: "CC BY-SA 4.0", author: "Windsurf ro" },
+  kitesurf: { path: "0/0e/Kitesurfing_in_Sweden.jpg", licence: "CC0", author: "Da.Informator" },
+  sail: { path: "c/ce/Platu25_2021_World_Championship_1_by_Augustas_Didzgalvis.jpg", licence: "CC BY-SA 4.0", author: "Augustas Didžgalvis" },
+  ski: { path: "f/f1/Ebbetts_Pass_Scenic_Byway_-_Powder_Run_at_Bear_Valley_-_NARA_-_7718117.jpg", licence: "Public domain", author: "U.S. National Archives" },
+  backcountry_ski: { path: "8/84/Skitouring_in_Krasnya_Polyana.JPG", licence: "CC BY-SA 4.0", author: "SKas" },
+  nordic_ski: { path: "b/b9/Langrenn_i_Trysil.jpg", licence: "CC BY 2.0", author: "Ola Matsson" },
+  snowboard: { path: "7/73/Freeriding_Snowboarder_in_Axamer_Lizum_in_Austria_09_41_38_583000.jpeg", licence: "CC BY-SA 4.0", author: "Pittigrilli" },
+  snowshoe: { path: "0/06/Snowshoeing_in_Hokkaido.jpg", licence: "CC BY-SA 4.0", author: "Kingfiser" },
+  ice_skate: { path: "b/bc/Ice_skating_at_Moravsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD.jpg", licence: "CC BY-SA 4.0", author: "Jetam2" },
+  weights: { path: "7/7c/Fit_young_man_doing_deadlift_exercise_in_gym.jpg", licence: "CC BY 2.0", author: "Nenad Stojkovic" },
+  crossfit: { path: "9/96/Fitness_center_showcases_new_functional_fitness_box_%284384841%29.jpg", licence: "Public domain", author: "U.S. Air Force / Arielle Vasquez" },
+  hiit: { path: "7/75/Kettle_bell_squats.jpg", licence: "CC BY 2.0", author: "Tyler Read" },
+  yoga: { path: "f/fe/Yoga_asana_by_sea.jpg", licence: "CC BY 2.0", author: "Alex Beattie" },
+  pilates: { path: "9/97/Club_Pilates_Brest_kergaradec_studio_pilates_reformer_n%C3%A9ons.jpg", licence: "CC BY 4.0", author: "Clubpilatesbrest" },
+  elliptical: { path: "9/9d/Gimnasio_del_hotel_Hilton_Garden_Aeropuerto_de_Bogot%C3%A1_20220702_170050.jpg", licence: "CC BY-SA 4.0", author: "Josefito123" },
+  rowing_machine: { path: "c/ce/TechnoGym_Indoor-Ruderger%C3%A4te_Demonstration_auf_der_FIBO_2019_in_K%C3%B6ln%2C_Deutschland_%2847952465622%29.jpg", licence: "CC BY 2.0", author: "dronepicr" },
+  workout: { path: "b/b6/Total_body_resistance_130207-N-FR671-067.jpg", licence: "Public domain", author: "U.S. Navy / Jonathan Colon" },
+  climb: { path: "3/31/Climber_Steward_climbing_at_White_Cliffs_of_Dover_%2851132141561%29.jpg", licence: "Public domain", author: "Joshua Tree National Park" },
+  dance: { path: "8/81/Bharatanatyam_dance_performance_at_the_Khajuraho_Dance_Festival_2026_062.jpg", licence: "CC BY-SA 4.0", author: "WarmaFiesta" },
+  cricket: { path: "0/08/Cricket_at_Lord%27s_%2816545553043%29.jpg", licence: "CC BY 2.0", author: "DncnH" },
+  football: { path: "4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg", licence: "CC BY-SA 3.0", author: "Rick Dikeman" },
+  badminton: { path: "3/37/Haikou_People%27s_Park_-_people_playing_badminton_-_01.jpg", licence: "CC0", author: "Anna Frodesiak" },
+  tennis: { path: "2/29/USTA_National_Campus.jpg", licence: "CC BY 2.0", author: "Matthew Kaiser" },
+  table_tennis: { path: "f/f6/Table_Tennis_09.jpg", licence: "CC BY-SA 4.0", author: "Inusah Ganiyu" },
+  squash: { path: "b/b3/Stretching_on_court.jpg", licence: "CC BY-SA 4.0", author: "Present for steve" },
+  padel: { path: "9/96/Padel_Tennis_Arena_ISPO_2014.jpg", licence: "CC0", author: "Ordercrazy" },
+  pickleball: { path: "f/f7/Pickleball_Pros.jpg", licence: "CC BY-SA 4.0", author: "Picklerpeej" },
+  basketball: { path: "b/b8/East_River_Park_td_%282025-11-21%29_058_-_Delancey_Street_Basketball_Courts.jpg", licence: "CC BY-SA 4.0", author: "Tdorante10" },
+  volleyball: { path: "a/a1/NCAA_beach_volleyball_match_at_Stanford_in_2016_%2826517288255%29.jpg", licence: "CC BY 2.0", author: "John Loo" },
+  kabaddi: { path: "2/22/Kabaddi_match.jpg", licence: "CC BY-SA 4.0", author: "Sumathiraju" },
+  hockey: { path: "5/57/HOCKEY_ARGENTINA_PAKISTAN.jpg", licence: "Public domain", author: "Michelangelo-36" },
+  golf: { path: "1/17/Golfer_driving.jpg", licence: "CC0", author: "Pexels" },
+  skateboard: { path: "3/30/Skateboarder_jumping_off_a_ledge_at_Skatepark_des_Ursulines_in_Brussels_%28DSCF4486%29.jpg", licence: "CC BY 4.0", author: "Trougnouf" },
+  inline_skate: { path: "6/6b/A6300717-126_%2849758660268%29.jpg", licence: "CC BY-SA 2.0", author: "Joseph Gage" },
+  hero: { path: "9/95/Sun_rising_over_a_blanket_of_clouds%2C_Nandi_Hills%2C_Karnataka_%28edit%29.jpg", licence: "CC BY-SA 4.0", author: "Sri Chakra Pranav, UnpetitproleX" },
+  dusk: { path: "2/27/Man_cycling_at_sunset.jpg", licence: "CC0", author: "skeeze" },
+};
+
+const WIDE = new Set(['hero', 'dusk']);
+export const remotePhoto = (key) => {
+  const { path } = PHOTOS[key];
+  return `https://thumb.wikimedia.org/wikipedia/commons/thumb/${path}/${WIDE.has(key) ? 1920 : 960}px-${path.split('/').pop()}`;
+};
+export const photoPage = (key) => `https://commons.wikimedia.org/wiki/File:${PHOTOS[key].path.split('/').pop()}`;

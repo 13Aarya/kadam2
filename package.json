@@ -1,0 +1,17 @@
+{
+  "name": "kadam",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Kadam: an activity tracker with recoverable sign-up, an activity explorer, feed controls and a companion chatbot",
+  "workspaces": ["client", "server"],
+  "engines": { "node": ">=20.19.0" },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c green,yellow \"npm run dev -w server\" \"npm run dev -w client\"",
+    "build": "npm run build -w client",
+    "start": "npm start -w server",
+    "photos": "node scripts/photos.mjs",
+    "seed": "npm run seed -w server",
+    "test": "npm test -w server"
+  },
+  "devDependencies": { "concurrently": "^9.0.0" }
+}
